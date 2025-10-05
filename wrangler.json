@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "jemput2u-4877",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "70cb2f82-b5a8-4fd6-91aa-116c65adb4d6",
+      "database_name": "my_ecard_db"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
